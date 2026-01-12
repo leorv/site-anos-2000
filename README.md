@@ -129,6 +129,10 @@ Para a experiência completa, recomendo:
 - Cache limpo
 - Um pouco de nostalgia no coração kkkk
 
+## Telas
+
+![Home](./imgs/malucoso.png)
+
 ---
 
 ## 📜 Licença
